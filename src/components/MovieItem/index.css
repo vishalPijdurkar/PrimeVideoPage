@@ -1,0 +1,52 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+
+.movie-item {
+  width: 100%;
+  height: auto;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  padding: 10px;
+}
+
+.movie-thumbnail {
+  width: 100%;
+  height: auto;
+}
+
+.full-screen-model {
+  width: calc(100vw - 16px);
+  min-height: 100vh;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-player {
+  padding: 80px 20px;
+  width: 80%;
+  height: auto;
+  position: relative;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trigger-button {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+
+.responsive-container {
+  width: 90%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
